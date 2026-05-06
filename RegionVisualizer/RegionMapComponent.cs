@@ -76,6 +76,12 @@ namespace RegionVisualizer
                 ((int)(texture.Height * map.ZoomLevel)) * (chunkSize * chunksPerRegion)/regionMapSize,
                 renderZ
             );
+
+            //capi.Render.RenderRectangle(-1,-1,0,2,2, unchecked((int)0xFFFF0000));
+
+            LineRenderer lineRenderer = new LineRenderer();
+            lineRenderer.RenderLine(capi.Render, -1, -1, 1, 1);
+            lineRenderer.RenderRectangle(capi.Render, -1, -1, 1, 1);
         }
 
         public override void Dispose()
